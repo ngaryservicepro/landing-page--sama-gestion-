@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://landing-page-sama-gestion.onrender.com/sitemap.xml
